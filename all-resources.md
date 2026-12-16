@@ -1,5 +1,12 @@
 # 🚀 Free AI Resources
 
+- **How are you so organized YT Videos links**
+  - [The Brutal Truth About Time Management No One Wants to Hear](https://youtu.be/XPEDJun8G_E?si=qNu4hPY-eyFdl2YA)
+  - [How I Manage My Time - 10 Time Management Tips](https://youtu.be/iONDebHX9qk?si=pwkRc7hr_xoyFc_u)
+  - [How to gain control of your free time](https://youtu.be/n3kNlFMXslo?si=E6yYMsHEBLHU_vxJ)
+  - [I’m begging you to manage your time](https://youtu.be/ATdRtfp2-dE?si=A50dm8fPbL50mqgf)
+  - [5 Habits That Save Me 25+ Hours a Week](https://youtu.be/ISHC4kuVqRA?si=VQRDAbTxtolZl2uN)
+  - [WHAT TO DO WHEN NOTHING GOES OUR WAY](https://youtu.be/Soyozs9hXF0?si=jDeUPDaAKtUR-alT)
 - **Free AI Course YouTube Channel (CampusX)**: [Browse playlists](https://www.youtube.com/@campusx-official/playlists)
 - **DSA Visual Learning**: [Explore here](https://byte-sized-algorithms.vercel.app/#/big-o/1)
 - **Karpathy Skills Repo**: [View on GitHub](https://github.com/multica-ai/andrej-karpathy-skills)
