@@ -1,5 +1,7 @@
 # 🚀 Free AI Resources
 
+- **Timeline 2026 travel visualizer**
+  - [Link to detailed steps](https://github.com/tejadandigunta/ai-architecture/blob/main/timeline-2026.md)
 - **How are you so organized YT Videos links**
   - [The Brutal Truth About Time Management No One Wants to Hear](https://youtu.be/XPEDJun8G_E?si=qNu4hPY-eyFdl2YA)
   - [How I Manage My Time - 10 Time Management Tips](https://youtu.be/iONDebHX9qk?si=pwkRc7hr_xoyFc_u)
