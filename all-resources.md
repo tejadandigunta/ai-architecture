@@ -1,7 +1,6 @@
 # 🚀 Free AI Resources
 
-- **Anthropic FDE course**
-  - [AI Fluency for builders](https://academy.claude.com/courses/ai-fluency-for-builders)
+- **Anthropic FDE course**: [AI Fluency for builders](https://academy.claude.com/courses/ai-fluency-for-builders)
 - **Timeline 2026 travel visualizer**
   - [Link to detailed steps](https://github.com/tejadandigunta/ai-architecture/blob/main/timeline-2026.md)
 - **How are you so organized YT Videos links**
